@@ -37,8 +37,8 @@
 		"wrangler": "4.98.0"
 	},
 	"dependencies": {
-		"@fontsource-variable/inter": "5.2.8",
-		"@fontsource-variable/roboto-slab": "5.2.8",
+		"@fontsource-variable/inter": "6.0.2",
+		"@fontsource-variable/roboto-slab": "6.0.2",
 		"@lucide/svelte": "1.17.0",
 		"basecoat-css": "0.3.11"
 	}
