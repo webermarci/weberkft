@@ -5,8 +5,8 @@
     "": {
       "name": "weberkft",
       "dependencies": {
-        "@fontsource-variable/inter": "5.2.8",
-        "@fontsource-variable/roboto-slab": "5.2.8",
+        "@fontsource-variable/inter": "6.0.3",
+        "@fontsource-variable/roboto-slab": "6.0.2",
         "@lucide/svelte": "1.17.0",
         "basecoat-css": "0.3.11",
       },
@@ -127,9 +127,9 @@
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.3", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q=="],
 
-    "@fontsource-variable/inter": ["@fontsource-variable/inter@5.2.8", "", {}, "sha512-kOfP2D+ykbcX/P3IFnokOhVRNoTozo5/JxhAIVYLpea/UBmCQ/YWPBfWIDuBImXX/15KH+eKh4xpEUyS2sQQGQ=="],
+    "@fontsource-variable/inter": ["@fontsource-variable/inter@6.0.3", "", {}, "sha512-QzlUocp2GxMmIfps17LnUZytDXffgL7UM+1t2h36j0am6bKF1WMsyaBspS5/J3vTF6me+IIyvO0xzKwE82dkDw=="],
 
-    "@fontsource-variable/roboto-slab": ["@fontsource-variable/roboto-slab@5.2.8", "", {}, "sha512-cdvOSwocP50xS01gXqnGxw7uFcCZQgn1IDlqiAmNuZP4uEVScYAKMDC+aWsbP1grn9QdMJ2frhcuVBNXniBVGA=="],
+    "@fontsource-variable/roboto-slab": ["@fontsource-variable/roboto-slab@6.0.2", "", {}, "sha512-nqfQcPWS6mc5X8BwMw4snfEUkuWHwhLUptgE7HiOSfUCabE22H5Y285T4eEtKw+R/N+S3oj85owRHSkf7wJVmw=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
